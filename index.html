@@ -1,0 +1,136 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="@media.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h2>ISMAB Integrated Service</h2>
+            <div>
+                <a href="">home</a>
+                <a href="">about</a>
+                <a href="">products</a>
+                <a href="">contact</a>
+            </div>
+        </nav>
+    </header>
+    <section id="home" class="hero">
+        <h1>   WELCOME TO MY WEBSITE</h1>
+    </section>
+    <section id="about" class="about">
+        <h2>about us</h2>
+        <p>simple responsive web</p>
+    </section>
+    <section id="products">
+        <h2>products</h2>
+        <div class="products">
+            <img src="http://picsum.photos/400/300?1" alt="">
+            <img src="http://picsum.photos/400/300?2" alt="">
+            <img src="http://picsum.photos/400/300?3" alt="">
+            <img src="http://picsum.photos/400/300?4" alt="">
+            <img src="http://picsum.photos/400/300?5" alt="">
+            <img src="http://picsum.photos/400/300?6" alt="">
+            <!-- <img src="" alt="">
+            <img src="" alt="">
+            <img src="" alt="">
+            <img src="" alt="">
+            <img src="" alt=""> -->
+        </div>
+    </section>
+    <section id="contact" class="contact">
+        <h2>contact</h2>
+        <p>abdullahiismail1900@gmail.com</p>
+    </section>
+    <footer>
+        <p>&copy;2026 Ismatech</p>
+    </footer>    
+</body>
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    line-height: 1.6;
+}
+header{
+   background: #333;
+   color: white;
+   padding: 15 20;
+   position:sticky;
+   top: 0;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav a{
+    color: #fff;
+    text-decoration: none;
+    margin-left: 15px;
+    text-transform: capitalize;
+}
+.hero{
+    height: 90vh;
+    background: url(http://picsum.photos/1200/800) no-repeat center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+.hero h1{
+    font-size: 3rem;
+    background: rgba(0, 0, 0, 5);
+    padding: 20px;
+}
+section{
+    padding: 50px 20px;
+    text-align: center;
+}
+.about{
+    background: #f4f4f4;
+}
+.products{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+    padding: 20px;
+}
+.products img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+.contact{
+    background: #333;
+    color: #fff;
+}
+footer{
+background: #111;
+color: #fff;
+text-align: center;
+padding: 10px;
+}
+
+
+@media (max-width:48rem){
+    .hero h1{
+        font-size: 2rem;
+    }
+    nav{
+        flex-direction: column;
+    }
+    nav div{
+        margin: 10px, 0 0;
+    }
+}
+</html>
